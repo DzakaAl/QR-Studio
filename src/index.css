@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+/* QR Generator design system — soft, modern, friendly. All colors HSL. */
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 215 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 30% 15%;
+
+    --primary: 217 91% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 217 91% 50%;
+
+    --secondary: 214 32% 94%;
+    --secondary-foreground: 215 30% 20%;
+
+    --muted: 214 32% 94%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 217 91% 95%;
+    --accent-foreground: 217 91% 40%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 25% 88%;
+    --input: 214 25% 90%;
+    --ring: 217 91% 50%;
+
+    --radius: 1rem;
+
+    --surface: 210 40% 96%;
+    --shadow-elegant: 0 20px 50px -20px hsl(217 91% 50% / 0.25);
+    --shadow-soft: 0 4px 20px -8px hsl(215 30% 30% / 0.1);
+    --shadow-card: 0 1px 3px hsl(215 30% 30% / 0.04), 0 8px 24px -8px hsl(215 30% 30% / 0.08);
+
+    --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 215 35% 8%;
+    --foreground: 210 30% 96%;
+
+    --card: 215 30% 12%;
+    --card-foreground: 210 30% 96%;
+
+    --popover: 215 30% 12%;
+    --popover-foreground: 210 30% 96%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 215 35% 8%;
+    --primary-glow: 217 91% 60%;
+
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 30% 96%;
+
+    --muted: 215 25% 16%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 217 50% 22%;
+    --accent-foreground: 217 91% 80%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 217 91% 60%;
+
+    --surface: 215 32% 10%;
+    --shadow-elegant: 0 20px 50px -20px hsl(217 91% 50% / 0.4);
+    --shadow-soft: 0 4px 20px -8px hsl(0 0% 0% / 0.4);
+    --shadow-card: 0 1px 3px hsl(0 0% 0% / 0.3), 0 8px 24px -8px hsl(0 0% 0% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .bg-surface {
+    background-color: hsl(var(--surface));
+  }
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
